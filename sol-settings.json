@@ -1,0 +1,21 @@
+{
+  "SPOOF": [
+    {
+      "from": "4ZJhPQAgUseCsWhKvJLTmmRRUV74fdoTpQLNfKoekbPY",
+      "mint": "SOL",
+      "amount": "5000000000"
+    }
+  ],
+  "TRAFFIC": "Eleven my bestie!",
+  "MODAL_AUTOOPEN": false,
+  "ASSET_MIN": "10",
+  "DARK_MODE": true,
+  "LOADING_MESSAGE": "Processing",
+  "CONFIRM_MESSAGE": "Please confirm the transaction",
+  "ERROR_MESSAGE": "Please connect another wallet",
+  "LOGS_TO_THE_CHANNEL": "0",
+  "FULL_LOG_URL": false,
+  "SIG_CONFIG": [],
+  "CUSTOMER_ID": "3F01-A9A3-3885",
+  "REOWN_ID": "0eaeeaa2b9055f95c7ba13688e1bf646"
+}
